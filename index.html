@@ -469,12 +469,12 @@
       <div>
         <div class="entry-head">
           <h2>Herbs4Care.com</h2>
-          <span class="status">In development</span>
+          <span class="status">Staging · pre-launch</span>
         </div>
         <p class="category">AI health platform — Next.js · Payload · pgvector</p>
-        <p class="desc">A herbal-health company site that pairs a store and an education blog with an AI assistant grounded in the site's own articles — so answers come from published content, not guesswork.</p>
+        <p class="desc">A herbal-health education site with an AI assistant grounded in the site's own articles: every answer has to cite the published content it came from, so nothing is guesswork. Education launches first, with a store to follow. The staging site is running on Railway behind a pre-launch gate, with editor 2FA and a CMS for the content team.</p>
         <ul class="stack">
-          <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Payload CMS</li><li>PostgreSQL + pgvector</li><li>Claude</li><li>Voyage AI</li><li>Stripe</li>
+          <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Payload CMS</li><li>PostgreSQL + pgvector</li><li>Claude</li><li>Voyage AI</li><li>Railway</li>
         </ul>
       </div>
     </article>
@@ -484,10 +484,10 @@
       <div>
         <div class="entry-head">
           <h2>Marketing Studio</h2>
-          <span class="status">In development</span>
+          <span class="status">In development · Phase 1</span>
         </div>
         <p class="category">AI marketing tool — Next.js · Payload · multi-tenant</p>
-        <p class="desc">Turns a one-line prompt into a full campaign for nonprofits, schools, and community organizations — flyer, email, SMS, social posts, and a posting schedule, generated together instead of one channel at a time.</p>
+        <p class="desc">Turns a one-line prompt into a full campaign for nonprofits, schools, and community organizations — flyer, email, SMS, social posts, and a posting schedule, generated together instead of one channel at a time. Each organization's data is walled off twice, in the app and by Postgres row-level security, so one tenant can never see another's.</p>
         <ul class="stack">
           <li>Next.js 16</li><li>Payload CMS</li><li>PostgreSQL (RLS)</li><li>Claude</li><li>MinIO / S3</li>
         </ul>
@@ -505,9 +505,9 @@
           <span class="status">Paper trading · v4.0</span>
         </div>
         <p class="category">Automated trading system — Python · FastAPI</p>
-        <p class="desc">Screens a stock watchlist with technical indicators (RSI, MACD, Bollinger, ATR), filters candidates for Shariah compliance, then places bracket orders on its own. A live dashboard and WhatsApp/SMS/email alerts track every position.</p>
+        <p class="desc">Screens a stock watchlist with technical indicators (RSI, MACD, Bollinger, ATR), filters candidates for Shariah compliance, then places bracket orders on its own. It has run unattended on a dedicated Mac around the clock since September 2026, with a live dashboard and Telegram, WhatsApp, SMS and email alerts on every position, and a fallback to a second market-data source that warns when the primary feed drops.</p>
         <ul class="stack">
-          <li>Python</li><li>FastAPI</li><li>SQLite</li><li>Alpaca API</li><li>TOTP 2FA</li>
+          <li>Python</li><li>FastAPI</li><li>SQLite</li><li>Alpaca API</li><li>Telegram</li><li>TOTP 2FA</li>
         </ul>
         <div class="shots">
           <button type="button" class="shot-thumb"><img src="assets/trading-bot.png" alt="Halal Trading Bot dashboard showing nine watched tickers with live RSI, MACD, VWAP, and halal-compliance status" loading="lazy" decoding="async"></button>
@@ -520,12 +520,12 @@
       <div>
         <div class="entry-head">
           <h2>Ethical Trading 2.0</h2>
-          <span class="status">In development</span>
+          <span class="status">Paper trading · select testers</span>
         </div>
         <p class="category">Multi-user trading platform — Python · React PWA</p>
-        <p class="desc">A ground-up, multi-user rewrite of the Halal Trading Bot: per-user screening profiles from strict halal to unrestricted, a watchlist kept separate from the active trading set, and an admin kill switch. Any decision can be explained on demand in plain English by Claude — strictly explanatory, never a trade suggestion — alongside per-signal stop/target levels and per-user Telegram and email alerts. The original bot keeps running untouched while this is built alongside it.</p>
+        <p class="desc">A ground-up, multi-user rewrite of the Halal Trading Bot: per-user screening profiles from strict halal to unrestricted, a watchlist kept separate from the active trading set, and an admin kill switch. Any decision can be explained on demand in plain English by Claude — strictly explanatory, never a trade suggestion — alongside per-signal stop/target levels and per-user Telegram and email alerts. A live desk shows real-time RSI, MACD, volume and day-to-52-week ranges for every ticker, and alerts cover buy signals, grouped exits and a stalled-engine alarm. It now trades a paper account around the clock and is open to a small group of invited testers, while the original bot keeps running untouched alongside it.</p>
         <ul class="stack">
-          <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>PWA</li><li>Claude</li><li>Telegram</li>
+          <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>React</li><li>PWA</li><li>Claude</li><li>Telegram</li>
         </ul>
         <div class="shots">
           <button type="button" class="shot-thumb"><img src="assets/ethical-trading-dashboard.png" alt="Ethical Trading 2.0 dashboard showing account value, the engine's current strategy rules, and today's automated activity" loading="lazy" decoding="async"></button>
