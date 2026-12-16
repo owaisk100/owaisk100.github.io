@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Four Working Systems — Owais</title>
-<meta name="description" content="A developer portfolio indexing four projects — a live nonprofit site, an AI health platform, a nonprofit marketing tool, and a halal trading bot.">
+<title>Working Index — Owais</title>
+<meta name="description" content="A developer portfolio: a live nonprofit site, an AI health platform, marketing and school-management tools, a restaurant point of sale, and halal trading and stock-screening systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -431,7 +431,7 @@
   <section class="ledger" aria-label="Portfolio summary">
     <dl>
       <dt>Projects</dt>
-      <dd>05</dd>
+      <dd>08</dd>
     </dl>
     <dl>
       <dt>In production</dt>
@@ -439,7 +439,7 @@
     </dl>
     <dl>
       <dt>Built on</dt>
-      <dd style="font-size:1.05rem">Claude, Next.js, Python</dd>
+      <dd style="font-size:1.05rem">Claude, Next.js, Python, Laravel, Flutter</dd>
     </dl>
   </section>
 
@@ -502,10 +502,10 @@
       <div>
         <div class="entry-head">
           <h2>Halal Trading Bot</h2>
-          <span class="status">Paper trading · v4.0</span>
+          <span class="status">Retired · December 2026</span>
         </div>
         <p class="category">Automated trading system — Python · FastAPI</p>
-        <p class="desc">Screens a stock watchlist with technical indicators (RSI, MACD, Bollinger, ATR), filters candidates for Shariah compliance, then places bracket orders on its own. It has run unattended on a dedicated Mac around the clock since September 2026, with a live dashboard and Telegram, WhatsApp, SMS and email alerts on every position, and a fallback to a second market-data source that warns when the primary feed drops.</p>
+        <p class="desc">The first version of the trading system, now replaced by Ethical Trading 2.0. It screened a stock watchlist with technical indicators (RSI, MACD, Bollinger, ATR), filtered candidates for Shariah compliance, then placed bracket orders on a paper account on its own. It ran unattended on a dedicated Mac from September to December 2026, with a live dashboard and Telegram, WhatsApp, SMS and email alerts on every position, and a fallback to a second market-data source that warned when the primary feed dropped.</p>
         <ul class="stack">
           <li>Python</li><li>FastAPI</li><li>SQLite</li><li>Alpaca API</li><li>Telegram</li><li>TOTP 2FA</li>
         </ul>
@@ -523,7 +523,7 @@
           <span class="status">Paper trading · select testers</span>
         </div>
         <p class="category">Multi-user trading platform — Python · React PWA</p>
-        <p class="desc">A ground-up, multi-user rewrite of the Halal Trading Bot: per-user screening profiles from strict halal to unrestricted, a watchlist kept separate from the active trading set, and an admin kill switch. Any decision can be explained on demand in plain English by Claude — strictly explanatory, never a trade suggestion — alongside per-signal stop/target levels and per-user Telegram and email alerts. A live desk shows real-time RSI, MACD, volume and day-to-52-week ranges for every ticker, and alerts cover buy signals, grouped exits and a stalled-engine alarm. It now trades a paper account around the clock and is open to a small group of invited testers, while the original bot keeps running untouched alongside it.</p>
+        <p class="desc">A ground-up, multi-user rewrite of the Halal Trading Bot: per-user screening profiles from strict halal to unrestricted, a watchlist kept separate from the active trading set, and an admin kill switch. Any decision can be explained on demand in plain English by Claude — strictly explanatory, never a trade suggestion — alongside per-signal stop/target levels and per-user Telegram and email alerts. A live desk shows real-time RSI, MACD, volume and day-to-52-week ranges for every ticker, and alerts cover buy signals, grouped exits and a stalled-engine alarm. It now trades a paper account around the clock and is open to a small group of invited testers, and has fully replaced the original bot.</p>
         <ul class="stack">
           <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>React</li><li>PWA</li><li>Claude</li><li>Telegram</li>
         </ul>
@@ -532,6 +532,51 @@
           <button type="button" class="shot-thumb"><img src="assets/ethical-trading-watchlist.png" alt="Ethical Trading 2.0 watchlist with live RSI, MACD, and signal data across 13 tracked tickers" loading="lazy" decoding="async"></button>
           <button type="button" class="shot-thumb"><img src="assets/ethical-trading-analytics.png" alt="Ethical Trading 2.0 analytics page showing realised P&amp;L and win rate from closed paper trades" loading="lazy" decoding="async"></button>
         </div>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="num">06</div>
+      <div>
+        <div class="entry-head">
+          <h2>School Management Platform</h2>
+          <span class="status">In development · pre-pilot</span>
+        </div>
+        <p class="category">Multi-school SaaS — Laravel · Livewire · PWA</p>
+        <p class="desc">Runs weekend and Quran-memorization schools from one system, each under its own branding: class registration, attendance, daily homework sheets, mark sheets, and accounts for parents and students. Report cards move from draft to submitted, approved and published, and each published card is stored as a one-page PDF snapshot, so later edits never change what a family was given. One school's records stay out of every other school's reach by default.</p>
+        <ul class="stack">
+          <li>PHP 8.2</li><li>Laravel 12</li><li>Livewire 3</li><li>MySQL</li><li>mPDF</li><li>PWA</li><li>Docker</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="num">07</div>
+      <div>
+        <div class="entry-head">
+          <h2>Restaurant POS</h2>
+          <span class="status">In development</span>
+        </div>
+        <p class="category">Multi-tenant point of sale — Flutter · Fastify · React</p>
+        <p class="desc">Point-of-sale terminals that keep taking orders when the internet drops: they sync with each other over the restaurant's own network and catch up with the cloud later. Kitchen tickets print per station and reroute to a backup printer if one fails. Each restaurant is tailored through configuration rather than custom code, managed from a web back office with two-factor sign-in. Card payments run against a simulated processor for now, with recovery from a mid-payment power cut already tested.</p>
+        <ul class="stack">
+          <li>Flutter</li><li>TypeScript</li><li>Fastify</li><li>React 19</li><li>PostgreSQL (RLS)</li><li>Drizzle</li><li>ESC/POS</li><li>Playwright</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="num">08</div>
+      <div>
+        <div class="entry-head">
+          <h2>Halal Stock Screening Tools</h2>
+          <span class="status">List in use · screener built</span>
+        </div>
+        <p class="category">Data tools — Python · SEC EDGAR · GitHub Actions</p>
+        <p class="desc">Two tools that screen US stocks against AAOIFI Shariah Standard 21 from opposite directions. One computes a verdict from a company's own SEC filings and shows every ratio and filing behind it. The other rebuilds a list of about 450 stocks each week from openly available sources, naming the source of every verdict; Ethical Trading 2.0 uses it as a warning check. When sources disagree the answer is “doubtful”, and missing data is never treated as compliant. Automated screening, not a fatwa or investment advice.</p>
+        <ul class="stack">
+          <li>Python 3.12</li><li>SEC EDGAR / XBRL</li><li>GitHub Actions</li><li>pytest</li>
+        </ul>
       </div>
     </article>
   </main>
